@@ -3,7 +3,7 @@ Help residents find their lost dogs and cats through an accessible chatbot and w
 
 ## In Scope:
 ```diff
-- In scope idea
+https://github.com/tpalzkill/CodeInnvoate-Oracle-TomsTeam/projects/3#column-8984082
 ```
 
 ## Out of Scope:
