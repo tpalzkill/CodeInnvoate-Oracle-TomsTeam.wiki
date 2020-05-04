@@ -8,5 +8,5 @@ https://github.com/tpalzkill/CodeInnvoate-Oracle-TomsTeam/projects/3#column-8984
 
 ## Out of Scope:
 ```diff
-! Out of scope idea
+https://github.com/tpalzkill/CodeInnvoate-Oracle-TomsTeam/projects/3#column-8984087
 ```
