@@ -1,5 +1,5 @@
 ## Goal Statement:
-<add human readable goal statement>
+Help residents find their lost dogs and cats through an accessible chatbot and web interface utilizing API's and imported data.
 
 ## In Scope:
 ```diff
