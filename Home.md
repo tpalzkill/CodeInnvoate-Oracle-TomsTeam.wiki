@@ -7,7 +7,7 @@ Welcome to the Virtual Code Innovate! These Wiki pages will help guide your team
 Team 1
 | Name 	        | Email	                |Github Username: | Phone:       | 
 |---	        |---	                |---	          |---	         |
-| Add Name  	| Add Email  	        | Add Github Username 	  | Add Phone Number |
+| Tom Palzkill 	| thomas.palzkill@oracle.com | tpalzkill | 713-777-8777 |
 | Add Name  	| Add Email  	        | Add Github Username 	  | Add Phone Number |
 | Add Name  	| Add Email  	        | Add Github Username 	  | Add Phone Number |
 | | | | |
