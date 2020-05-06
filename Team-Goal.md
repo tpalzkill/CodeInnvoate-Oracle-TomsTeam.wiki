@@ -1,2 +1,2 @@
 ## Goal Statement:
-<add human readable goal statement>
+add human readable goal statement
